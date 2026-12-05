@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+!.env.example
+backend/models/*.keras
+backend/models/*.h5
+
+.env.*
+!.env.example
+
+*.backup
+*.before-live-boxes

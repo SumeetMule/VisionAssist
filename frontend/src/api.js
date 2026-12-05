@@ -1,0 +1,1 @@
+import axios from 'axios';const api=axios.create({baseURL:import.meta.env.VITE_API_BASE_URL||'http://127.0.0.1:8000',timeout:120000});export const health=()=>api.get('/health').then(r=>r.data);export const detect=async(file,endpoint='/api/v1/detect/image')=>{const f=new FormData();f.append('file',file);return (await api.post(endpoint,f)).data;};

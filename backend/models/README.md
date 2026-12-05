@@ -1,0 +1,1 @@
+Place visionassist_model.keras here. Configure model output decoding in backend/app/model_service.py. Do not commit oversized weights; use a versioned model artifact store.
