@@ -1,8 +1,12 @@
-fastapi==0.115.6
+﻿--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi==0.115.12
 uvicorn[standard]==0.34.0
 python-multipart==0.0.20
 Pillow==11.0.0
 numpy==1.26.4
 opencv-python-headless==4.10.0.84
-tensorflow==2.18.0
-keras-cv==0.9.0
+
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+ultralytics==8.4.227
